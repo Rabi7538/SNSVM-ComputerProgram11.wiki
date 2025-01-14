@@ -1,4 +1,4 @@
-# Welcome to the SNSVM-ComputerProgram11 wiki!
+# Welcome to the SNSVM-ComputerProgram11 !
 ## Python Programming Language
 Python is a high-level, interpreted, general-purpose programming language that emphasizes code readability, simplicity, and versatility. Created by Guido van Rossum and first released in 1991, Python has grown to become one of the most widely used programming languages in the world.
 
