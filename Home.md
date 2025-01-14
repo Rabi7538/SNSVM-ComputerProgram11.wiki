@@ -1,23 +1,23 @@
-Welcome to the SNSVM-ComputerProgram11 wiki!
-Python Programming Language
+# Welcome to the SNSVM-ComputerProgram11 wiki!
+## Python Programming Language
 Python is a high-level, interpreted, general-purpose programming language that emphasizes code readability, simplicity, and versatility. Created by Guido van Rossum and first released in 1991, Python has grown to become one of the most widely used programming languages in the world.
 
-Key Features of Python:
+## **Key Features of Python:**
 Readable Syntax: Python’s design philosophy emphasizes code readability. The use of indentation to define code blocks instead of braces makes Python code often easier to read and understand.
 
-Interpreted Language: Python is an interpreted language, meaning that code is executed line-by-line, and you don’t need to compile it before running it.
+### Interpreted Language: Python is an interpreted language, meaning that code is executed line-by-line, and you don’t need to compile it before running it.
 
-Dynamically Typed: You don’t need to declare the type of a variable when you define it. The type is inferred during runtime.
+### Dynamically Typed: You don’t need to declare the type of a variable when you define it. The type is inferred during runtime.
 
-Garbage Collected: Python automatically manages memory allocation and garbage collection, freeing developers from worrying about memory management.
+### Garbage Collected: Python automatically manages memory allocation and garbage collection, freeing developers from worrying about memory management.
 
-Large Standard Library: Python includes a robust standard library that provides modules and tools for a variety of tasks, such as file I/O, system calls, internet protocols, and more.
+### Large Standard Library: Python includes a robust standard library that provides modules and tools for a variety of tasks, such as file I/O, system calls, internet protocols, and more.
 
-Object-Oriented and Multi-Paradigm: Python supports both procedural and object-oriented programming paradigms and also has functional programming features.
+### Object-Oriented and Multi-Paradigm: Python supports both procedural and object-oriented programming paradigms and also has functional programming features.
 
-Cross-platform: Python runs on various platforms, including Windows, macOS, and Linux, and can be used for web development, data analysis, artificial intelligence, scientific computing, and more.
+### Cross-platform: Python runs on various platforms, including Windows, macOS, and Linux, and can be used for web development, data analysis, artificial intelligence, scientific computing, and more.
 
-Basic Syntax of Python:
+### Basic Syntax of Python:
 Hello World Example:
 
 python
